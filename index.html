@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shadow Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Mini Shadow Generator</h2>
+
+  <input type="file" id="fgInput" accept="image/*">
+  <input type="file" id="bgInput" accept="image/*"><br><br>
+
+  <label>Light Angle (0-360°):</label>
+  <input type="number" id="angle" value="45" min="0" max="360"><br>
+
+  <label>Light Elevation (0-90°):</label>
+  <input type="number" id="elevation" value="30" min="0" max="90"><br><br>
+
+  <button id="generateBtn">Generate Shadow</button>
+  <br><br>
+  <canvas id="canvas"></canvas>
+
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>

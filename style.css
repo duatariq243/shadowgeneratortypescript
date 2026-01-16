@@ -1,0 +1,86 @@
+/* ===== Reset & base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ===== Heading ===== */
+h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #1a73e8;
+  text-align: center;
+}
+
+/* ===== Inputs & labels ===== */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+input[type="file"],
+input[type="number"] {
+  display: block;
+  width: 250px;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input[type="file"]:hover,
+input[type="number"]:hover,
+input[type="file"]:focus,
+input[type="number"]:focus {
+  border-color: #1a73e8;
+  outline: none;
+}
+
+/* ===== Button ===== */
+button {
+  background-color: #1a73e8;
+  color: #fff;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #155ab6;
+  transform: translateY(-2px);
+}
+
+/* ===== Canvas styling ===== */
+canvas {
+  margin-top: 30px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 500px) {
+  input[type="file"],
+  input[type="number"] {
+    width: 100%;
+  }
+}
